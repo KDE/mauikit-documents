@@ -2,13 +2,14 @@
 # This file is distributed under the same license as the mauikit-documents package.
 #
 # SPDX-FileCopyrightText: 2025 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: mauikit-documents\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-11-17 11:51+0000\n"
-"PO-Revision-Date: 2025-05-04 18:39+0300\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-23 10:47+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -21,7 +22,7 @@ msgstr ""
 #: src/code/cbz/code/ArchiveBookModel.cpp:568
 #, kde-format
 msgid "Creating archive in %1"
-msgstr "Izveidot arhīvu: „%1“"
+msgstr "Izveido arhīvu „%1“"
 
 #: src/code/cbz/code/ArchiveBookModel.cpp:580
 #, kde-format
@@ -31,12 +32,12 @@ msgstr "Raksta ACBF datos"
 #: src/code/cbz/code/ArchiveBookModel.cpp:591
 #, kde-format
 msgid "Copying across all files not marked for deletion"
-msgstr "Kopēt pāri visām datnēm, kas nav atzīmētas dzēšanai"
+msgstr "Kopē visas datnes, kas nav atzīmētas dzēšanai"
 
 #: src/code/cbz/code/ArchiveBookModel.cpp:599
 #, kde-format
 msgid "Copying over %1"
-msgstr "Kopēt pāri „%1“"
+msgstr "Kopē „%1“"
 
 #: src/code/cbz/code/ArchiveBookModel.cpp:628
 #, kde-format
@@ -48,7 +49,7 @@ msgstr "Kopē visu saturu no „%1“ uz „%2“"
 msgid ""
 "Successfully replaced old archive with the new archive - now loading the new "
 "archive..."
-msgstr "Jaunais arhīvs ir nomainīts pret veco arhīvu — ielādē jauno arhīvu..."
+msgstr "Vecais arhīvs ir sekmīgi aizstāts ar jauno — ielādē jauno arhīvu…"
 
 #: src/controls.6/poppler/PDFViewer.qml:48
 #, kde-format
@@ -78,12 +79,12 @@ msgstr "Meklēt"
 #: src/controls.6/poppler/PDFViewer.qml:238
 #, kde-format
 msgid "Search Selected Text on Google..."
-msgstr "Meklēt atlasīto tekstu ar „Google“..."
+msgstr "Meklēt atlasīto tekstu ar „Google“…"
 
 #: src/controls.6/poppler/PDFViewer.qml:451
 #, kde-format
 msgid "Locked"
-msgstr "Slēgta"
+msgstr "Slēgts"
 
 #: src/controls.6/poppler/PDFViewer.qml:451
 #, kde-format
