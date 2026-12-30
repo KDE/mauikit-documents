@@ -78,7 +78,7 @@ msgstr "Qidiriş"
 #: src/controls.6/poppler/PDFViewer.qml:238
 #, kde-format
 msgid "Search Selected Text on Google..."
-msgstr "Tanlangan matnni Googleʼda qidiriş..."
+msgstr "Tanlangan matnni Googleda qidiriş..."
 
 #: src/controls.6/poppler/PDFViewer.qml:451
 #, kde-format
